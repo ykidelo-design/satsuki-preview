@@ -1,3 +1,0 @@
-# プロトタイプのため全体を非公開にしています（site.indexing を true にすると解除されます）
-User-agent: *
-Disallow: /

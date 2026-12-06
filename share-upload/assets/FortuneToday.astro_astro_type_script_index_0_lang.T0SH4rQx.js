@@ -1,1 +1,0 @@
-import"./fortune-view.C2mxkw9g.js";
